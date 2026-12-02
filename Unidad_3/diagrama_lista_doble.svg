@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
+  <rect width="1100" height="360" fill="#ffffff"/>
+  <text x="550" y="45" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#172033">Lista doblemente enlazada</text>
+  <text x="550" y="78" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#475569">Cada nodo contiene dato, ant (anterior) y sig (siguiente)</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="90" y="130" width="250" height="115" rx="12" fill="#eef6ff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="425" y="130" width="250" height="115" rx="12" fill="#eef6ff" stroke="#2563eb" stroke-width="2"/>
+    <rect x="760" y="130" width="250" height="115" rx="12" fill="#eef6ff" stroke="#2563eb" stroke-width="2"/>
+    <g fill="#1e293b" font-size="17" font-weight="bold">
+      <text x="215" y="158">Nodo 1</text><text x="550" y="158">Nodo 2</text><text x="885" y="158">Nodo 3</text>
+    </g>
+    <g fill="#334155" font-size="15">
+      <text x="215" y="190">ant: None</text><text x="215" y="218">dato: 10</text><text x="215" y="238">sig: Nodo 2</text>
+      <text x="550" y="190">ant: Nodo 1</text><text x="550" y="218">dato: 20</text><text x="550" y="238">sig: Nodo 3</text>
+      <text x="885" y="190">ant: Nodo 2</text><text x="885" y="218">dato: 30</text><text x="885" y="238">sig: None</text>
+    </g>
+  </g>
+  <g stroke="#16a34a" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M350 165 H415 M405 155 L415 165 L405 175"/>
+    <path d="M685 165 H750 M740 155 L750 165 L740 175"/>
+    <path d="M415 275 H350 M360 265 L350 275 L360 285"/>
+    <path d="M750 275 H685 M695 265 L685 275 L695 285"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#15803d" text-anchor="middle">
+    <text x="382" y="145">sig</text><text x="717" y="145">sig</text>
+    <text x="382" y="302">ant</text><text x="717" y="302">ant</text>
+  </g>
+  <text x="550" y="340" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#475569">Se puede recorrer de izquierda a derecha y de derecha a izquierda.</text>
+</svg>
