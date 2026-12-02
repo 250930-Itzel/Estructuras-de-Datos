@@ -1,0 +1,13 @@
+Salida de prueba de estaciones.py
+==================================
+
+🚉 Tren iniciado en la terminal: Estación Central
+📍 Estación agregada: Estación Universidad
+📍 Estación agregada: Estación Aeropuerto
+➡️ Avanzando a: Estación Universidad
+➡️ Avanzando a: Estación Aeropuerto
+🛑 Llegaste a la estación final de la línea
+⬅️ Retrocediendo a: Estación Universidad
+
+==================================
+La salida corresponde a una ejecución de prueba del código estaciones.py.
