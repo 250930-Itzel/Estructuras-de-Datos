@@ -1,0 +1,35 @@
+GUÍA DE EXPOSICIÓN — SISTEMA DE GESTIÓN AEROPORTUARIA
+
+INTEGRANTE 1: MODELOS, NODOS Y LISTAS
+- modelos.py: explicar Vuelo, Pasajero, Tripulante y Equipaje.
+- nodos.py: NodoSimple tiene dato/siguiente; NodoDoble tiene dato/siguiente/anterior.
+- ListaSimple: bitácora histórica de vuelos finalizados.
+- ListaDoble: vuelos activos; permite recorrer hacia adelante y atrás y eliminar registros.
+
+INTEGRANTE 2: ESTRUCTURAS Y ORDENAMIENTO
+- Matriz: puertas de embarque organizadas en 2 filas por 5 columnas.
+- ListaCircular: el último nodo apunta al primero y rota los turnos.
+- Cola FIFO: el primer pasajero en entrar es el primero en abordar.
+- Pila LIFO: el último equipaje registrado es el primero en retirarse.
+- Merge Sort: ordena la bitácora por código.
+- Bubble Sort: ordena vuelos activos por prioridad descendente.
+
+FLUJO INTEGRADO
+1. Registrar un vuelo y asignarle una puerta libre.
+2. Registrar pasajeros en la cola de abordaje.
+3. Abordar al siguiente pasajero mediante dequeue.
+4. Asignar al siguiente tripulante de la lista circular.
+5. Registrar o retirar equipaje con push/pop.
+6. Al finalizar el vuelo, liberar la puerta y moverlo a la lista simple.
+7. Generar reportes ordenados.
+
+PREGUNTAS POSIBLES
+- FIFO: First In, First Out; primero en entrar, primero en salir.
+- LIFO: Last In, First Out; último en entrar, primero en salir.
+- Underflow: intentar retirar de una pila o cola vacía.
+- Overflow/límite: intentar acceder a una posición inválida o a una puerta ocupada.
+- Lista circular: el último nodo enlaza con el primero.
+- Nodo doble: anterior permite recorrer la estructura hacia atrás.
+- Merge Sort divide y combina; Bubble Sort compara nodos vecinos e intercambia sus datos.
+
+Ambos integrantes deben ejecutar el programa, seguir los enlaces de los nodos y explicar el código con sus propias palabras.
